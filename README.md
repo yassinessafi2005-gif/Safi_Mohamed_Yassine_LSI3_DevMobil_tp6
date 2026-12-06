@@ -27,47 +27,58 @@ Ajouter les captures correspondantes dans le dossier `captures/`.
 
 ### Base de données - `Helper.java`
 
-![Code de Helper.java](captures/code-helper.png)
+![Code de Helper.java](1.png)
+![Code de Helper.java](2.png)
+![Code de Helper.java](3.png)
 
 ### Modèle - `Produit.java`
 
-![Code de Produit.java](captures/code-produit.png)
+![Code de Produit.java](4.png)
+![Code de Produit.java](5.png)
 
 ### Écran d'ajout - `MainActivity.java` et `activity_main.xml`
 
-![Code de MainActivity.java](captures/code-main-activity.png)
+![Code de MainActivity.java](6.png)
+![Code de MainActivity.java](7.png)
 
-![Interface activity_main.xml](captures/code-activity-main.png)
+![Interface activity_main.xml](8.png)
+![Interface activity_main.xml](9.png)
 
 ### Liste des produits - `listeProduit.java` et `activity_liste_produit.xml`
 
-![Code de listeProduit.java](captures/code-liste-produit.png)
+![Code de listeProduit.java](10.png)
+![Code de listeProduit.java](11.png)
 
-![Interface activity_liste_produit.xml](captures/code-activity-liste-produit.png)
+![Interface activity_liste_produit.xml](12.png)
 
 ### Élément de la liste - `item.xml`
 
-![Interface item.xml](captures/code-item.png)
+![Interface item.xml](13.png)
 
 ### Détail d'un produit - `DetailProduit.java` et `activity_detail_produit.xml`
 
-![Code de DetailProduit.java](captures/code-detail-produit.png)
+![Code de DetailProduit.java](14.png)
+![Code de DetailProduit.java](15.png)
+![Code de DetailProduit.java](16.png)
 
-![Interface activity_detail_produit.xml](captures/code-activity-detail-produit.png)
+![Interface activity_detail_produit.xml](17.png)
+![Interface activity_detail_produit.xml](18.png)
 
 ## Résultat final
 
 ### Formulaire d'ajout d'un produit
 
-![Résultat final - ajout d'un produit](captures/resultat-ajout.png)
+![Résultat final - ajout d'un produit](19.png)
 
 ### Liste des produits enregistrés
 
-![Résultat final - liste des produits](captures/resultat-liste.png)
+![Résultat final - liste des produits](20.png)
 
 ### Détail, modification et suppression
 
-![Résultat final - détail d'un produit](captures/resultat-detail.png)
+![Résultat final - détail d'un produit](21.png)
+![Résultat final - détail d'un produit](22.png)
+![Résultat final - détail d'un produit](23.png)
 
 ## Organisation des captures
 
